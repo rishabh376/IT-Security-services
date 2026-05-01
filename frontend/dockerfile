@@ -1,0 +1,5 @@
+FROM nginx:alpine
+WORKDIR /code
+COPY . .
+EXPOSE 80
+RUN cp -r ./* /usr/share/nginx/html/
